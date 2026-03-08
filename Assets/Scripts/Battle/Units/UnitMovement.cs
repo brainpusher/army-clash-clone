@@ -5,8 +5,8 @@ namespace ArmyClash.Battle
 {
     public struct UnitMovement
     {
-        private const float AttackEnterRange = 1.2f;
-        private const float AttackExitRange = 1.5f;
+        private const float AttackEnterRange = 2.0f;
+        private const float AttackExitRange = 2.5f;
         private const float RetargetThreshold = 1f;
 
         private readonly NavMeshAgent _agent;

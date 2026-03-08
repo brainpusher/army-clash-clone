@@ -1,0 +1,70 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/BattleUI.uss?fileID=7433441132597879392&amp;guid=e519e8f8e19ff8648a1842759a709138&amp;type=3#BattleUI" />
+    <ui:VisualElement name="main-menu" class="screen overlay">
+        <ui:VisualElement class="strategy-panels-row" style="margin-bottom: 454px;">
+            <ui:VisualElement name="strategy-panel-left" class="strategy-panel">
+                <ui:Label text="LEFT ARMY" class="panel-title cyan-text" />
+                <ui:VisualElement class="strategy-row">
+                    <ui:Label text="Formation" class="strategy-label" />
+                    <ui:VisualElement class="strategy-buttons">
+                        <ui:Button name="left-formation-grid" text="Grid" class="btn-strategy selected" />
+                        <ui:Button name="left-formation-wedge" text="Wedge" class="btn-strategy" />
+                        <ui:Button name="left-formation-circle" text="Circle" class="btn-strategy" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:VisualElement class="strategy-row">
+                    <ui:Label text="Target Priority" class="strategy-label" />
+                    <ui:VisualElement class="strategy-buttons">
+                        <ui:Button name="left-target-nearest" text="Nearest" class="btn-strategy selected" />
+                        <ui:Button name="left-target-weakest" text="Weakest" class="btn-strategy" />
+                        <ui:Button name="left-target-strongest" text="Strongest" class="btn-strategy" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement name="strategy-panel-right" class="strategy-panel">
+                <ui:Label text="RIGHT ARMY" class="panel-title magenta-text" />
+                <ui:VisualElement class="strategy-row">
+                    <ui:Label text="Formation" class="strategy-label" />
+                    <ui:VisualElement class="strategy-buttons">
+                        <ui:Button name="right-formation-grid" text="Grid" class="btn-strategy selected" />
+                        <ui:Button name="right-formation-wedge" text="Wedge" class="btn-strategy" />
+                        <ui:Button name="right-formation-circle" text="Circle" class="btn-strategy" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:VisualElement class="strategy-row">
+                    <ui:Label text="Target Priority" class="strategy-label" />
+                    <ui:VisualElement class="strategy-buttons">
+                        <ui:Button name="right-target-nearest" text="Nearest" class="btn-strategy selected" />
+                        <ui:Button name="right-target-weakest" text="Weakest" class="btn-strategy" />
+                        <ui:Button name="right-target-strongest" text="Strongest" class="btn-strategy" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:Button name="randomize-button" text="RANDOMIZE ARMIES" class="btn btn-green" />
+        <ui:Button name="start-button" text="START BATTLE" class="btn btn-red" />
+    </ui:VisualElement>
+    <ui:VisualElement name="battle-hud" class="screen" style="display: none;">
+        <ui:VisualElement name="top-bar" class="top-bar">
+            <ui:VisualElement name="army1-side" class="army-side">
+                <ui:Label name="army1-count" text="20/20" class="count-label blue-text" />
+                <ui:VisualElement name="army1-bar-bg" class="bar-bg">
+                    <ui:VisualElement name="army1-bar-fill" class="bar-fill bar-blue" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:Label name="vs-label" text="VS" class="vs-label" />
+            <ui:VisualElement name="army2-side" class="army-side">
+                <ui:Label name="army2-count" text="20/20" class="count-label red-text" />
+                <ui:VisualElement name="army2-bar-bg" class="bar-bg">
+                    <ui:VisualElement name="army2-bar-fill" class="bar-fill bar-red" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="kill-feed" class="kill-feed" />
+        <ui:Button name="speed-button" text="x1" class="btn btn-dark speed-btn" />
+    </ui:VisualElement>
+    <ui:VisualElement name="result-screen" class="screen overlay" style="display: none;">
+        <ui:Label name="result-label" class="result-label" />
+        <ui:Button name="main-menu-button" text="MAIN MENU" class="btn btn-blue" />
+    </ui:VisualElement>
+</ui:UXML>

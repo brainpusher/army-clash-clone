@@ -1,0 +1,97 @@
+{
+    "UnitsPerArmy": 20,
+    "ArmySpacing": 20.0,
+    "UnitSpacing": 2.0,
+    "ColumnsPerArmy": 5,
+    "TeamLeftColor": { "r": 0.0, "g": 1.0, "b": 0.9, "a": 1.0 },
+    "TeamRightColor": { "r": 1.0, "g": 0.2, "b": 1.0, "a": 1.0 },
+    "Shapes": [
+        {
+            "Shape": 0,
+            "StatModifier": {
+                "Hp": 100.0,
+                "Atk": 10.0,
+                "Speed": 0.0,
+                "AtkSpd": 0.0
+            }
+        },
+        {
+            "Shape": 1,
+            "StatModifier": {
+                "Hp": 50.0,
+                "Atk": 20.0,
+                "Speed": 0.0,
+                "AtkSpd": 0.0
+            }
+        }
+    ],
+    "Sizes": [
+        {
+            "Size": 0,
+            "StatModifier": {
+                "Hp": -50.0,
+                "Atk": 0.0,
+                "Speed": 0.0,
+                "AtkSpd": 0.0
+            },
+            "ScaleFactor": 0.699999988079071
+        },
+        {
+            "Size": 1,
+            "StatModifier": {
+                "Hp": 50.0,
+                "Atk": 0.0,
+                "Speed": 0.0,
+                "AtkSpd": 0.0
+            },
+            "ScaleFactor": 1.2000000476837159
+        }
+    ],
+    "Colors": [
+        {
+            "UnitColor": 0,
+            "StatModifier": {
+                "Hp": 0.0,
+                "Atk": -15.0,
+                "Speed": 10.0,
+                "AtkSpd": 4.0
+            },
+            "DisplayColor": {
+                "r": 0.25,
+                "g": 0.5,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "UnitColor": 1,
+            "StatModifier": {
+                "Hp": -100.0,
+                "Atk": 20.0,
+                "Speed": -5.0,
+                "AtkSpd": 0.0
+            },
+            "DisplayColor": {
+                "r": 0.20000000298023225,
+                "g": 0.800000011920929,
+                "b": 0.25,
+                "a": 1.0
+            }
+        },
+        {
+            "UnitColor": 2,
+            "StatModifier": {
+                "Hp": 200.0,
+                "Atk": 40.0,
+                "Speed": -9.0,
+                "AtkSpd": 0.0
+            },
+            "DisplayColor": {
+                "r": 0.949999988079071,
+                "g": 0.20000000298023225,
+                "b": 0.20000000298023225,
+                "a": 1.0
+            }
+        }
+    ]
+}

@@ -4,7 +4,8 @@
 
 1. Открыть проект в **Unity 6** (6000.0.61f1)
 2. Открыть сцену `Assets/Scenes/BattleScene.unity`
-3. Play
+3. В окне Game выбрать альбомное разрешение (например 2880x1620)
+4. Play
 
 Баланс лежит в `Assets/Resources/GameDefinitions.json`, редактировать удобнее через окно **ArmyClash -> Definitions Editor**.
 
